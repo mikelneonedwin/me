@@ -4,9 +4,7 @@ import reactHooks from 'eslint-plugin-react-hooks'
 import reactRefresh from 'eslint-plugin-react-refresh'
 import tseslint from 'typescript-eslint'
 import { globalIgnores } from 'eslint/config'
-import { createRequire } from 'module';
 
-const require = createRequire(import.meta.url);
 
 export default tseslint.config([
   globalIgnores(['dist']),
@@ -23,4 +21,4 @@ export default tseslint.config([
       globals: globals.browser,
     },
   },
-]);																																																																																																																																																																																																																																																																										
+]);
